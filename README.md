@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Karolina
 
-<!--
-**trajkovskakarolina/trajkovskakarolina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science PhD student at the University of Primorska (UP FAMNIT), working on Human-Computer Interaction and Augmented Reality.
 
-Here are some ideas to get you started:
+### 🎓 This profile is for teaching
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I use this GitHub account for **Computer Practicum 1**, where I teach **Git, C programming and LaTeX**. Here you'll find course materials, exercises and examples for students.
+
+### 🔗 Looking for my own projects?
+
+- 🦊 My projects live on GitLab: [gitlab.com/karlyy](https://gitlab.com/karlyy)
+- 🌍 Portfolio: [trajkovska.com](https://trajkovska.com)
+- ✉️ Contact: karolina.trajkovska@famnit.upr.si
