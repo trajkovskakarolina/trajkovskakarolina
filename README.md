@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Karolina (Karly)
+# 👋 Hi, I'm Karolina
 
 I'm a Computer Science PhD student at the University of Primorska (UP FAMNIT), working on Human-Computer Interaction and Augmented Reality.
 
